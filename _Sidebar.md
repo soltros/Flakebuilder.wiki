@@ -1,0 +1,8 @@
+* [Home](Home)
+* [Complete bit catalog](Bits)
+* [Bits by category](Categories)
+* [Presets](Presets)
+* [Inputs and overlays](Inputs)
+* [Generation and building](Safety-and-Building)
+* [Catalog authoring](Catalog-Authoring)
+* [Wiki source coverage](Wiki-Source-Coverage)
