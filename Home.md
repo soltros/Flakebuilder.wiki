@@ -2,7 +2,7 @@
 
 Flakebuilder builds a complete, single-file `flake.nix` from selectable configuration bits. It is a menu-driven derivation of [Configbuilder](https://github.com/soltros/configbuilder): choose a preset, add or remove bits, add inputs and overlays, then generate a flake you own.
 
-The catalog currently contains **239 bits**, **12 presets**, and **5 built-in inputs**. Generated flakes are saved in `~/generated_flakes` by default.
+The catalog currently contains **239 bits**, **12 presets**, and **6 built-in inputs**. It also includes **413 NUR repositories** with **1,453 package attributes** for browsing and selection. Generated flakes are saved in `~/generated_flakes` by default.
 
 ## Quick start
 
@@ -12,7 +12,11 @@ cd Flakebuilder
 go run .
 ```
 
-Use the interactive menu to select a preset and bits. The command line can generate non-interactively:
+Use the interactive menu to select a preset and bits. The category browser keeps the catalog manageable: Enter opens a category, Space toggles a bit, and Backspace/Esc returns to the category list. Press `n` to browse NUR repositories, Enter to shop through a repository's packages, and Space to add packages.
+
+Press `g` to open the generated flake for review. Press `y` to request generation, then confirm with `y` again. Flakebuilder runs a non-activating Nix dry-run before publishing the result.
+
+The command line can generate non-interactively:
 
 ```bash
 go run . --preset minimal --bits ssh,pipewire --output ~/generated_flakes/my-flake
@@ -26,6 +30,7 @@ Generation always writes the flake first. Optional parse, lock, evaluation, and 
 * [Bits by category](Categories)
 * [Presets](Presets)
 * [Inputs and overlays](Inputs)
+* [NUR package shopping](NUR)
 * [Building and validation](Safety-and-Building)
 * [Catalog authoring](Catalog-Authoring)
 * [NixOS Wiki coverage](Wiki-Source-Coverage)
