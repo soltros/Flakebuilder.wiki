@@ -31,6 +31,7 @@ Generation always writes the flake first. Optional parse, lock, evaluation, and 
 * [Presets](Presets)
 * [Inputs and overlays](Inputs)
 * [NUR package shopping](NUR)
+* [Nixpkgs package shop](Packages)
 * [Deploying a generated flake](Deploying)
 * [Building and validation](Safety-and-Building)
 * [Catalog authoring](Catalog-Authoring)
