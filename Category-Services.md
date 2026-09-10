@@ -2,10 +2,10 @@
 
 5 bits are in this category.
 
-| ID | Label | Description | Requires | Inputs | Evidence |
-|---|---|---|---|---|---|
-| `jackett` | Jackett | Jackett | — | — | catalog |
-| `jellyfin` | Jellyfin media server | Jellyfin media server | — | — | catalog |
-| `pipewire` | PipeWire audio | PipeWire audio | — | — | catalog |
-| `printing` | Printing | Printing | — | — | catalog |
-| `syncthing` | Syncthing | Syncthing | user | — | catalog |
+| ID | Label | Description | Requires | Inputs |
+|---|---|---|---|---|
+| `jackett` | Jackett | Jackett | — | — |
+| `jellyfin` | Jellyfin media server | Jellyfin media server | — | — |
+| `pipewire` | PipeWire audio | PipeWire audio | — | — |
+| `printing` | Printing | Printing | — | — |
+| `syncthing` | Syncthing | Syncthing | user | — |

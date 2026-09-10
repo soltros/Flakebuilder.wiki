@@ -2,7 +2,7 @@
 
 Flakebuilder builds a complete, single-file `flake.nix` from selectable configuration bits. It is a menu-driven derivation of [Configbuilder](https://github.com/soltros/configbuilder): choose a preset, add or remove bits, add inputs and overlays, then generate a flake you own.
 
-The catalog currently contains **239 bits**, **12 presets**, and **6 built-in inputs**. It also includes **413 NUR repositories** with **1,453 package attributes** for browsing and selection. Generated flakes are saved in `~/generated_flakes` by default.
+The catalog currently contains **1,739 bits**, **12 presets**, and **6 built-in inputs** across 46 categories. It also includes **413 NUR repositories** with **1,453 package attributes** for browsing and selection. Generated flakes are saved in `~/generated_flakes` by default.
 
 ## Quick start
 
