@@ -4,6 +4,7 @@
 * [Presets](Presets)
 * [Inputs and overlays](Inputs)
 * [NUR package shopping](NUR)
+* [Deploying a generated flake](Deploying)
 * [Generation and building](Safety-and-Building)
 * [Catalog authoring](Catalog-Authoring)
 * [Wiki source coverage](Wiki-Source-Coverage)
